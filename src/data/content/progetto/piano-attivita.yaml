@@ -141,80 +141,20 @@ components:
 
       components:
 
-        
-        ### 2025 - Q4
+        ### 2027 - Q1
         - name: TextImageCta
-          title: "2025 — Q4" #C
+          title: "2027 — Q1" #C
           headingLevel: 3
           noSpace: false
-        
-        - name: TextImageCta
-          headingLevel: 4
-          specular: false
-          title: "Adeguamento sezione media" #C
-          text: | #C
-            Sottotitolazione di tutti i video online sul sito di Designers Italia, per essere accessibili e fruibili da tutti in diversi contesti.
-          ctas:
-          - label: Intanto visita la sezione media #C
-            url: "https://designers.italia.it/community/media/" #M
-            blank: false #M #C true if new tab for external links
-            icon:
-              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
-              color: primary
-              align: middle
-              hidden: true
-              size: sm
-              addonClasses: ms-2 
 
         - name: TextImageCta
           headingLevel: 4
-          specular: false
-          title: "Community call: progettare bene con .italia" #C
+          specular: true
+          image: "/images/design-system-menu.svg"
+          alt: ""
+          title: "Rilascio delle risorse di .italia v2" #C
           text: | #C
-            Evento in cui gli enti stessi raccontano le loro esperienze d’uso del design system, condividendo buone pratiche di progettazione utili al resto della community.
-          ctas:
-          - label: Scopri di più #C
-            url: "https://designers.italia.it/community/eventi/20251119-community-call-design-system-italia/" #M
-            blank: false #M #C true if new tab for external links
-            icon:
-              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
-              color: primary
-              align: middle
-              hidden: true
-              size: sm
-              addonClasses: ms-2
-
-        - name: TextImageCta
-          headingLevel: 4
-          specular: false
-          title: "Nuovi strumenti per progettare servizi" #C
-          text: | #C
-            Integrazione del kit dedicato alla progettazione di processi e servizi digitali, mirato alla comprensione del valore per gli stakeholder e all’individuazione di aree di miglioramento.
-          ctas:
-          - label: Esplora la versione attuale del kit #C
-            url: "https://designers.italia.it/risorse-per-progettare/progettare/processi-e-servizi/" #M
-            blank: false #M #C true if new tab for external links
-            icon:
-              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
-              color: primary
-              align: middle
-              hidden: true
-              size: sm
-              addonClasses: ms-2 
- 
-        
-        ### 2026
-        - name: TextImageCta
-          title: "2026" #C
-          headingLevel: 3
-          noSpace: false 
-              
-        - name: TextImageCta
-          headingLevel: 4
-          specular: false
-          title: "Nuova versione di .italia" #C
-          text: | #C
-            Il design system .italia passa alla versione 2, con importanti aggiornamenti su tutte le principali risorse per la progettazione e lo sviluppo.
+            Il design system .italia passa alla versione 2: escono le nuove versioni stabili di UI Kit Italia, Bootstrap Italia e Dev Kit Italia, insieme alla documentazione aggiornata.
           ctas:
           - label: Nel frattempo utilizza la versione attuale #C
             url: "https://designers.italia.it/design-system/" #M
@@ -226,7 +166,93 @@ components:
               hidden: true
               size: sm
               addonClasses: ms-2
-              
+          - label: Vai alla board del progetto per seguire i lavori #C
+            url: "https://github.com/orgs/italia/projects/17/views/30" #M
+            blank: true #M #C true if new tab for external links
+            screenReaderText: " (si apre in una nuova finestra)"
+            icon:
+              icon: sprites.svg#it-github #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Modelli: miglioramento continuo" #C
+          text: | #C
+            Prosecuzione dei lavori di manutenzione ed evoluzione di tutti i modelli di sito e servizi di Designers Italia per risorse sempre aggiornate ed allineate, ed un'esperienza d’uso di qualità.
+          ctas:
+          - label: Scopri i modelli #C
+            url: "https://designers.italia.it/modelli/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+
+# ————— THE PAST ————— #
+
+    - title: I risultati che abbiamo raggiunto
+      headingLevel: 2
+      background: light
+      menu: false
+      centered: true
+      text: | #C
+        Le attività più importanti, gli obiettivi e i traguardi realizzati
+
+      components:
+
+        ### 2026 - Q4
+        - name: TextImageCta
+          title: "2026 — Q4" #C
+          headingLevel: 3
+          noSpace: false
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Nuovo fondamento per il design system .italia: la visualizzazione dei dati" #C
+          text: | #C
+            Indicazioni per progettare visualizzazioni di dati efficaci e accessibili, che rappresentano informazioni complesse in modo chiaro e coerente, curando struttura, colori e tipografia.
+          ctas:
+          - label: Esplora il fondamento #C
+            url: "https://designers.italia.it/design-system/fondamenti/visualizzazione-dati/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: true
+          image: "/images/risorse-per-progettare/icons/kit_impostazione_progetto.svg"
+          alt: ""
+          title: "Nuovo kit per impostare i progetti di trasformazione digitale" #C
+          text: | #C
+            Strumenti operativi per definire il perimetro di un progetto e preparare il documento di ingaggio dei fornitori, per avviare i lavori in modo rapido e nel rispetto della normativa.
+          ctas:
+          - label: Scopri il kit #C
+            url: "https://designers.italia.it/risorse-per-progettare/organizzare/impostazione-progetto/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
         - name: TextImageCta
           headingLevel: 4
           specular: false
@@ -245,16 +271,24 @@ components:
               hidden: true
               size: sm
               addonClasses: ms-2
-              
+
+        ### 2026 - Q3
+        - name: TextImageCta
+          title: "2026 — Q3" #C
+          headingLevel: 3
+          noSpace: false
+
         - name: TextImageCta
           headingLevel: 4
           specular: false
-          title: "Modelli: miglioramento continuo" #C
+          title: "Bootstrap Italia 3 e Dev Kit Italia in versione beta" #C
           text: | #C
-            Prosecuzione dei lavori di manutenzione di tutti i modelli di sito e servizi di Designers Italia per risorse sempre aggiornate ed allineate, ed un'esperienza d’uso di qualità.
+            Entrano in fase beta le librerie di sviluppo della prossima versione di .italia: Bootstrap Italia 3 a maggio e, a luglio, il nuovo Dev Kit Italia, un kit di web component indipendente dai framework e costruito su Bootstrap Italia 3, presentato in anteprima alla community nel Community lab di maggio.
+
+            ![](/images/community/202607-un-kit-per-ogni-ambiente-di-sviluppo-il-nuovo-dev-kit-italia-1920x923.png)
           ctas:
-          - label: Scopri i modelli #C
-            url: "https://designers.italia.it/modelli/" #M
+          - label: Leggi la notizia #C
+            url: "/community/notizie/202607-un-kit-per-ogni-ambiente-di-sviluppo-il-nuovo-dev-kit-italia/" #M
             blank: false #M #C true if new tab for external links
             icon:
               icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
@@ -262,23 +296,240 @@ components:
               align: middle
               hidden: true
               size: sm
-              addonClasses: ms-2      
-               
-          
-              
-       
+              addonClasses: ms-2
+          - label: Guarda il Community lab #C
+            url: "/community/media/202606-il-nuovo-dev-kit-italia-e-gli-ultimi-progressi-del-design-system-italia/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+          - label: Esplora la documentazione di Dev Kit Italia #C
+            url: "https://italia.github.io/dev-kit-italia/" #M
+            blank: true #M #C true if new tab for external links
+            screenReaderText: " (si apre in una nuova finestra)"
+            icon:
+              icon: sprites.svg#it-external-link #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+          - label: Segui i rilasci di Bootstrap Italia #C
+            url: "https://github.com/italia/bootstrap-italia/releases" #M
+            blank: true #M #C true if new tab for external links
+            screenReaderText: " (si apre in una nuova finestra)"
+            icon:
+              icon: sprites.svg#it-github #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+          - label: Vai alla board del progetto per seguire i lavori #C
+            url: "https://github.com/orgs/italia/projects/17" #M
+            blank: true #M #C true if new tab for external links
+            screenReaderText: " (si apre in una nuova finestra)"
+            icon:
+              icon: sprites.svg#it-github #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
 
-# ————— THE PAST ————— #
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Nuovo corso per impostare progetti di trasformazione digitale" #C
+          text: | #C
+            Un corso per orientarsi tra norme, linee guida, attività e strumenti, e impostare in modo efficace la progettazione di servizi pubblici digitali.
+          ctas:
+          - label: Vai al corso #C
+            url: "https://designers.italia.it/formazione/imparare/impostare-la-progettazione-di-servizi-digitali/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
 
-    - title: I risultati che abbiamo raggiunto
-      headingLevel: 2
-      background: light
+        ### 2026 - Q2
+        - name: TextImageCta
+          title: "2026 — Q2" #C
+          headingLevel: 3
+          noSpace: false
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Menzione d’Onore al Compasso d’Oro ADI per il modello ASL" #C
+          text: | #C
+            Il progetto della Misura 1.4.1 del PNRR per i portali web delle aziende sanitarie locali, basato sul modello di sito di Designers Italia, riceve la Menzione d’Onore al Compasso d’Oro ADI 2026.
+
+            ![](/images/community/202605-adi-menzione-asl-1920x923.png)
+          ctas:
+          - label: Vai alla notizia #C
+            url: "https://designers.italia.it/community/notizie/20260529-premiato-al-compasso-d-oro-adi-2026-il-progetto-della-misura-1-4-1-del-pnrr-per-i-portali-web-delle-asl/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Raccomandazioni di design per l’interoperabilità" #C
+          text: | #C
+            Indicazioni per progettare interfacce che applicano il principio once only, senza chiedere ai cittadini informazioni che la pubblica amministrazione possiede già.
+          ctas:
+          - label: Vai alla notizia #C
+            url: "https://designers.italia.it/community/notizie/202607-le-nuove-raccomandazioni-di-design-per-l-interoperabilita/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Community lab: progettare API di qualità" #C
+          text: | #C
+            Strumenti e buone pratiche per definire e verificare semantica e sintassi delle API, per servizi pubblici interoperabili.
+          ctas:
+          - label: Vai alla registrazione dell’evento #C
+            url: "https://designers.italia.it/community/media/202605-progettare-api-di-qualita-per-servizi-pubblici-interoperabili/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        ### 2026 - Q1
+        - name: TextImageCta
+          title: "2026 — Q1" #C
+          headingLevel: 3
+          noSpace: false
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Community call: dallo sviluppo al riuso" #C
+          text: | #C
+            Esperienze concrete di collaborazione sul software open source nella PA e presentazione di due soluzioni a riuso realizzate dalle università.
+          ctas:
+          - label: Vai alla registrazione dell’evento #C
+            url: "https://designers.italia.it/community/media/202603-dallo-sviluppo-al-riuso-buone-pratiche-del-software-nella-pa/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+    - background: null
       menu: false
       centered: true
-      text: | #C
-        Le attività più importanti, gli obiettivi e i traguardi realizzati
 
       components:
+
+        ### 2025 - Q4
+        - name: TextImageCta
+          title: "2025 — Q4" #C
+          headingLevel: 3
+          noSpace: false
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Adeguamento sezione media" #C
+          text: | #C
+            Sottotitolazione di tutti i video online sul sito di Designers Italia, per essere accessibili e fruibili da tutti in diversi contesti.
+          ctas:
+          - label: Visita la sezione media #C
+            url: "https://designers.italia.it/community/media/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: true
+          image: "/images/risorse-per-progettare/icons/kit_migrazione.svg"
+          alt: ""
+          title: "Nuovo kit per la migrazione di un sito" #C
+          text: | #C
+            Strumenti operativi per definire URL e breadcrumbs coerenti e impostare i reindirizzamenti, per completare in modo ordinato il passaggio dal vecchio al nuovo sito.
+          ctas:
+          - label: Scopri il kit #C
+            url: "https://designers.italia.it/risorse-per-progettare/realizzare/migrazione-sito/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Community call: progettare bene con .italia" #C
+          text: | #C
+            Evento in cui gli enti stessi raccontano le loro esperienze d’uso del design system, condividendo buone pratiche di progettazione utili al resto della community.
+          ctas:
+          - label: Vai alla registrazione dell’evento #C
+            url: "https://designers.italia.it/community/media/202511-community-call-progettare-bene-con-il-design-system-italia/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Webinar: scrivere semplice per i cittadini" #C
+          text: | #C
+            Come rendere i contenuti della PA più chiari, utili e accessibili attraverso scelte consapevoli di linguaggio e tono di voce.
+          ctas:
+          - label: Vai alla registrazione dell’evento #C
+            url: "https://designers.italia.it/community/media/202512-scrivere-semplice-per-i-cittadini-linguaggio-e-tono-di-voce/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
 
         ### 2025 - Q3
         - name: TextImageCta
@@ -459,6 +710,30 @@ components:
               hidden: true
               size: sm
               addonClasses: ms-2  
+
+        - name: TextImageCta
+          headingLevel: 4
+          specular: false
+          title: "Avvio del nuovo kit di sviluppo basato su web component" #C
+          text: | #C
+            Inizia la realizzazione di un nuovo kit di sviluppo del design system .italia, personalizzabile e indipendente dai framework, con attività di ricerca che coinvolgono la community.
+          ctas:
+          - label: Vai alla notizia #C
+            url: "https://designers.italia.it/community/notizie/20250313-italia-risorse-in-miglioramento-continuo/" #M
+            blank: false #M #C true if new tab for external links
+            icon:
+              icon: sprites.svg#it-arrow-right #C #I #it-arrow-right | it-external-link for external links
+              color: primary
+              align: middle
+              hidden: true
+              size: sm
+              addonClasses: ms-2
+
+    - background: light
+      menu: false
+      centered: true
+
+      components:
 
         ### 2024 - Q4
         - name: TextImageCta
@@ -804,7 +1079,7 @@ components:
       centered: true
 
       components:
-      
+
         ### 2023 - Q4
         - name: TextImageCta
           title: "2023 — Q3 Q4" #C
@@ -951,12 +1226,6 @@ components:
               size: sm
               addonClasses: ms-2
 
-    - background: light
-      menu: false
-      centered: true
-
-      components:
-
         ### 2023 - Q2
         - name: TextImageCta
           title: "2023 — Q2" #C
@@ -1000,12 +1269,6 @@ components:
               hidden: true
               size: sm
               addonClasses: ms-2
-
-    - background: null
-      menu: false
-      centered: true
-
-      components:
 
         ### 2023 - Q1
         - name: TextImageCta
@@ -1277,12 +1540,6 @@ components:
               addonClasses: ms-2
 
 
-    - background: null
-      menu: false
-      centered: true
-
-      components:
-
         ### 2022 - Q3
         - name: TextImageCta
           title: "2022 — Q3" #C
@@ -1315,12 +1572,6 @@ components:
           text: | #C
             Progettazione di un quadro sinottico che crei un linguaggio comune tra chi progetta, chi sviluppa soluzioni di servizi digitali al cittadino e le amministrazioni che le devono gestire. Definizione dei diversi ambiti in cui viene usata la parola servizio. Definizione dei diversi livelli di granularità di un servizio e come vengono chiamati dal cittadino, dalla Pubblica Amministrazione e dagli ambienti tecnici.
 
-
-    - background: light
-      menu: false
-      centered: true
-
-      components:
 
         ### 2022 - Q2
         - name: TextImageCta
@@ -1439,12 +1690,6 @@ components:
               size: sm
               addonClasses: ms-2
 
-    - background: null
-      menu: false
-      centered: true
-
-      components:
-
         ### 2022 - Q1
         - name: TextImageCta
           title: "2022 — Q1" #C
@@ -1509,7 +1754,7 @@ components:
     ### ARCHIVIO
     - title: L'archivio storico
       headingLevel: 2
-      background: light
+      background: null
       menu: false
       centered: true
       components:
