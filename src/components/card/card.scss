@@ -25,3 +25,16 @@
     align-items: center;
   }
 }
+
+// Component index: icon on a light background, with a rule under it
+.filter-cards .it-card-image-wrapper .icon-img {
+  background-color: var(--card-icon-overlay-bg);
+  border-bottom: var(--card-icon-img-border-bottom);
+  border-top-left-radius: var(--bs-it-card-inner-border-radius);
+  border-top-right-radius: var(--bs-it-card-inner-border-radius);
+
+  > img {
+    object-fit: contain;
+    padding: 0.75rem 0;
+  }
+}

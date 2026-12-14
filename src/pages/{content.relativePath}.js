@@ -766,6 +766,7 @@ export const query = graphql`
             imgRatio
             rounded
             imgPlaceholder
+            iconImg
             fullHeight
             url
             text
